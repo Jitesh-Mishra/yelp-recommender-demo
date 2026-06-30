@@ -1,0 +1,9 @@
+artifacts/
+venv/
+*.pkl
+*.joblib
+*.json
+*.csv
+raw_data/
+__pycache__/
+.DS_Store
